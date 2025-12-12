@@ -1,0 +1,2 @@
+export { createConsignmentRoutes } from './consignmentRoutes';
+

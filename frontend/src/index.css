@@ -1,0 +1,44 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+}
+
+.light-theme {
+  --theme-color: #1fa2be;
+  --primary-color: #d5d7da;
+  --secondary-color: #ffffff;
+  --table-row-hover-color: #ebfff6;
+  --primary-font-color: #062041;
+  --secondary-font-color: #585e5d;
+  --bg-color: #f9f9f9;
+}
+
+.errorMessage {
+  color: #ff2e2e;
+  font-size: 12px;
+  font-weight: 400;
+  margin: 0 0 0 10px;
+  text-align: left;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}

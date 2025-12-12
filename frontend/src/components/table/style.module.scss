@@ -1,0 +1,60 @@
+@use "../../styles/variables" as *;
+
+.tableContainer {
+  margin-block: 20px;
+  overflow-x: auto;
+  max-width: 100%;
+}
+.table {
+  width: 100%;
+  background: white;
+  text-align: left;
+  border: 1px solid #e9eaeb;
+  border-radius: 10px;
+}
+
+.tableHeading {
+  padding: 12px 10px;
+  @include font(14px, 500, black);
+  background-color: #fafafa;
+  border-bottom: 1px solid #e9eaeb;
+  th {
+    text-wrap: nowrap;
+  }
+  th:last-child {
+    text-align: right;
+    padding-right: 40px;
+  }
+}
+
+.tableRow {
+  td {
+    padding: 20px 10px;
+    border-bottom: 1px solid #e9eaeb;
+    @include font(14px, 400, var(--primary-font-color));
+  }
+  td:last-child {
+    text-align: right;
+    padding-right: 40px;
+  }
+}
+.tableRow:last-child td {
+  border-bottom: none;
+}
+
+.tableBodyRow {
+  td {
+    padding: 20px 10px;
+    border-bottom: 1px solid #e9eaeb;
+    @include font(14px, 400, var(--primary-font-color));
+  }
+  td:last-child {
+    text-align: right;
+    padding-right: 40px;
+  }
+}
+
+.noReordFoundText {
+  text-align: center;
+  padding-block: 20px;
+}

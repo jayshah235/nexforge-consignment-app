@@ -1,0 +1,2 @@
+export { ConsignmentModel } from './Consignment';
+

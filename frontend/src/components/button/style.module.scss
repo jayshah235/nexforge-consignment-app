@@ -1,0 +1,19 @@
+@use "../../styles/variables" as *;
+
+.btnContainer {
+  border-radius: 8px;
+  text-align: center;
+  padding: 12px 16px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  height: max-content;
+  box-shadow: 0px 1px 2px 0px #0a0d120d;
+  background-color: var(--theme-color);
+  @include font(14px, 400, var(--secondary-color));
+}

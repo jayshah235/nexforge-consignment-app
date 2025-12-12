@@ -1,0 +1,2 @@
+export { ConsignmentService } from './consignmentService';
+

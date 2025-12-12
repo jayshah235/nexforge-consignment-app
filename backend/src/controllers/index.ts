@@ -1,0 +1,2 @@
+export { ConsignmentController } from './consignmentController';
+

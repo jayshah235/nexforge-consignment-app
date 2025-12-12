@@ -1,0 +1,24 @@
+@use "sass:map";
+
+@mixin font(
+  $fontSize: 1rem,
+  $fontWeight: 400,
+  $color: var(--primary-font-color)
+) {
+  font-size: $fontSize;
+  font-weight: $fontWeight;
+  color: $color;
+}
+
+@mixin gridColumn($columns: 2, $gap: 20px) {
+  display: grid;
+  grid-template-columns: repeat($columns, minmax(50px, 1fr));
+  grid-gap: $gap;
+
+  @media (max-width: 880px) {
+    grid-template-columns: repeat(2, minmax(50px, 1fr));
+  }
+  @media (max-width: 500px) {
+    grid-template-columns: repeat(1, minmax(50px, 1fr));
+  }
+}

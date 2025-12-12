@@ -1,0 +1,50 @@
+@use "../../styles/variables" as *;
+
+.fieldContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.inputContainer {
+  color: var(--secondary-font-color);
+  border: 1px solid var(--primary-color);
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+.label {
+  @include font(14px, 500, var(--secondary-font-color));
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  text-transform: capitalize;
+}
+.inputField {
+  @include font(16px, 400, var(--secondary-font-color));
+  border: none;
+  outline: none;
+  width: 100%;
+  background-color: transparent;
+}
+input::placeholder {
+  @include font(14px, 400, var(--secondary-font-color));
+  text-transform: capitalize;
+}
+.inputField::placeholder {
+  @include font(14px, 400, var(--secondary-font-color));
+  text-transform: capitalize;
+}
+
+.requiredField {
+  @include font(14px, 400, #ff2e2e);
+}
+
+.errorMsg {
+  color: #ff3535;
+  font-size: 12px;
+  margin: 2px 0 0 4px;
+}
